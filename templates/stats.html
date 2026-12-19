@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head><title>URL Stats</title></head>
+<body>
+  <h2>Statistics for {{ code }}</h2>
+  <p><strong>Original URL:</strong> <a href="{{ long_url }}">{{ long_url }}</a></p>
+  <p><strong>Short URL:</strong> {{ request.host_url }}{{ code }}</p>
+  <p><strong>Visits:</strong> {{ visits }}</p>
+</body>
+</html>
